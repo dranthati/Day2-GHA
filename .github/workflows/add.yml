@@ -7,8 +7,7 @@ jobs:
       matrix:
         python-version: ["3.10","3.11"]
     steps:
-      - name: download source
-      - uses: Actions/checkout@v4
+      - uses: actions/checkout@v4
       - name: setup python
         uses: Actions/setup-python@v5
         with: {python-version: ${{ matrix.python-version }}}
