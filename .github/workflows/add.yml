@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: setup python
-        uses: Actions/setup-python@v5
+        uses: actions/setup-python@v5
         with: {python-version: ${{ matrix.python-version }}}
       - name: install dependencies
         run: |
